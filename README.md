@@ -18,7 +18,7 @@ With GrimoireVNA (its firmware, and Renode as its submodule):
 ```
 git clone --recursive https://github.com/Elwimen/GrimoireVNA
 git clone https://github.com/Elwimen/renode-nanovna-bench
-(cd GrimoireVNA/third_party/renode && ./build.sh)      # needs the .NET 8 SDK, CMake, a C compiler
+(cd GrimoireVNA/third_party/renode && ./build.sh)      # needs the .NET 10 SDK, CMake, a C compiler
 make -C GrimoireVNA/firmware                           # the firmware, as for the unit (arm-none-eabi-gcc)
 pip install -r renode-nanovna-bench/requirements.txt
 ```
